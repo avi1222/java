@@ -7,7 +7,7 @@ public class Print {
         System.out.print("Enter a text: ");
         String input = sc.nextLine();
         
-        System.out.println("Hello you entered: " + input);
+        System.out.println("Hello you enter:" + input);
         
         sc.close();
     }
