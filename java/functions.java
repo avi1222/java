@@ -21,6 +21,17 @@ public class functions {
         int y = 20;
         return x*y;
     }
-    
+    // Input + No Output Function
+    findDiff(int a, int b){
+         int ret;
+         if(a>b){
+             ret = a-b;
+         }
+         else{
+             ret = b-a;
+         }
+         //Ternary Operator 
+         //ret = (a>b)? a-b:b-a;
+         System.out.println(ret);
     }
 }
