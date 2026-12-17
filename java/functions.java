@@ -10,19 +10,21 @@ return_type func_name (inputs or formal arguments/parameters)
 }
 */
 
-public class functions {
+public class functions { 
     // Input + Output Function
     int findSum(int a, int b){
         return a+b;
     }
+
     // No Input + Output Function
-    int findProd(void){
+    int findProd(){
         int x = 10;
         int y = 20;
         return x*y;
     }
+
     // Input + No Output Function
-    findDiff(int a, int b){
+    void findDiff(int a, int b){
          int ret;
          if(a>b){
              ret = a-b;
@@ -33,5 +35,25 @@ public class functions {
          //Ternary Operator 
          //ret = (a>b)? a-b:b-a;
          System.out.println(ret);
+    }
+    
+    // No Input + No Output Function
+    void findQuo(){
+        int x = 10;
+        int y = 20;
+        System.out.println(x/y);
+    }
+    public static void main (String[] args){
+        functions obj = new functions();
+        int a = 10;
+        int b = 20;
+        int result = obj.findSum(a, b);
+        System.out.println(result);
+        int prod = obj.findProd();
+        System.out.println(prod);
+        int c = 30;
+        int d = 40;
+        obj.findDiff(c,d);
+        obj.findQuo();
     }
 }
